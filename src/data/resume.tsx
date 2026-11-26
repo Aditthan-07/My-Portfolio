@@ -207,6 +207,34 @@ export const DATA = {
       visualSlotHint: "Order-to-audit manufacturing workflow, GST engine & 64-bit paisa arithmetic",
     },
     {
+      id: "pixel-truth",
+      title: "PixelTruth — AI Image Forensics & Research",
+      badge: "AI Forensics & Research",
+      image: "/projects/pixeltruth-architecture.svg",
+      description:
+        "Deep learning web application utilizing an ensemble of Vision Transformer (ViT) and Swin Transformer models to classify real vs. AI-generated synthetic images, integrated with input-gradient saliency heatmaps and an IEEE-format research paper.",
+      technologies: [
+        "Python",
+        "Flask",
+        "PyTorch",
+        "Hugging Face",
+        "Vision Transformer",
+        "Explainable AI",
+      ],
+      links: [
+        {
+          type: "Research Paper",
+          href: "/pixel-truth-paper.md",
+        },
+        {
+          type: "GitHub Repo",
+          href: "https://github.com/Aditthan-07/Pixel-Truth",
+        },
+      ],
+      visualSlotLabel: "PixelTruth Architecture & Saliency Heatmaps",
+      visualSlotHint: "Dual-transformer ensemble with input-gradient explainability",
+    },
+    {
       id: "finsight-ai",
       title: "FinSight AI — Personal Solvency & ML Wealth Engine",
       badge: "Mobile Prototype (WIP)",
@@ -237,30 +265,6 @@ export const DATA = {
       visualSlotHint: "Upload 1-2 mobile screenshots (e.g. 5-axis solvency radar, equity allocation basket)",
     },
     {
-      id: "aura",
-      title: "Aura — Local-First Habit & Task App",
-      badge: "Mobile Application",
-      video: "/projects/aura.mp4",
-      image: "/projects/aura.jpg",
-      description:
-        "Mobile habit and routine tracking application built with React Native and Expo, engineered around local-first data sovereignty with zero required accounts and automated OS-level advance alarm notifications scheduled 30 minutes before time-bound commitments.",
-      technologies: [
-        "React Native",
-        "Expo SDK",
-        "AsyncStorage",
-        "expo-notifications",
-        "TypeScript",
-      ],
-      links: [
-        {
-          type: "GitHub Repo",
-          href: "https://github.com/Aditthan-07/Aura",
-        },
-      ],
-      visualSlotLabel: "Aura Today & Schedule Mobile Screenshot",
-      visualSlotHint: "Upload mobile screen capture (Today's Agenda or Schedule alarm view)",
-    },
-    {
       id: "rag-cli",
       title: "RAG-CLI — Offline Semantic Document Retrieval",
       badge: "CLI & Vector Search",
@@ -282,28 +286,6 @@ export const DATA = {
       ],
       visualSlotLabel: "RAG-CLI Terminal Query Walkthrough",
       visualSlotHint: "Upload terminal GIF or CLI screen capture showing ingestion and querying",
-    },
-    {
-      id: "slither-king",
-      title: "Slither King — Classic Arcade Game",
-      badge: "Java Desktop Arcade",
-      video: "/projects/slither-king.mp4",
-      description:
-        "Modernized desktop Snake arcade game built in Java with Swing. Implements clean Object-Oriented Architecture, modular game loop managers (movement, collision detection, tunable obstacle generation), and persistent high-score tracking across sessions.",
-      technologies: [
-        "Java",
-        "Java Swing",
-        "OOP Architecture",
-        "State Persistence",
-      ],
-      links: [
-        {
-          type: "GitHub Repo",
-          href: "https://github.com/Aditthan-07/SlitherKing.git",
-        },
-      ],
-      visualSlotLabel: "Slither King Gameplay GIF / Screenshot",
-      visualSlotHint: "Upload desktop gameplay recording or screenshot showing snake movement & obstacle generation",
     },
     {
       id: "spiderverse",
@@ -358,6 +340,30 @@ export const DATA = {
       ],
       visualSlotLabel: "CSK Fan Hub Web Portal Screenshot",
       visualSlotHint: "Upload roster gallery or interactive milestone showcase screenshot",
+    },
+    {
+      id: "aura",
+      title: "Aura — Local-First Habit & Task App",
+      badge: "Mobile Application",
+      video: "/projects/aura.mp4",
+      image: "/projects/aura.jpg",
+      description:
+        "Mobile habit and routine tracking application built with React Native and Expo, engineered around local-first data sovereignty with zero required accounts and automated OS-level advance alarm notifications scheduled 30 minutes before time-bound commitments.",
+      technologies: [
+        "React Native",
+        "Expo SDK",
+        "AsyncStorage",
+        "expo-notifications",
+        "TypeScript",
+      ],
+      links: [
+        {
+          type: "GitHub Repo",
+          href: "https://github.com/Aditthan-07/Aura",
+        },
+      ],
+      visualSlotLabel: "Aura Today & Schedule Mobile Screenshot",
+      visualSlotHint: "Upload mobile screen capture (Today's Agenda or Schedule alarm view)",
     },
   ],
 
