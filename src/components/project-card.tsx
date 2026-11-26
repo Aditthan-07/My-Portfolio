@@ -3,7 +3,7 @@
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { ArrowUpRight, Github, ExternalLink, Smartphone, UploadCloud, ImageIcon } from "lucide-react";
+import { ArrowUpRight, Github, ExternalLink, Smartphone, UploadCloud, ImageIcon, FileText } from "lucide-react";
 import Link from "next/link";
 import React from "react";
 
@@ -120,8 +120,9 @@ export function ProjectCard({
         <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-border/60">
           {links.map((link, idx) => {
             const isApk = link.type.toLowerCase().includes("apk");
-            const isDemo = link.type.toLowerCase().includes("demo");
+            const isDemo = link.type.toLowerCase().includes("demo") || link.type.toLowerCase().includes("walkthrough");
             const isGit = link.type.toLowerCase().includes("git") || link.type.toLowerCase().includes("repo");
+            const isPaper = link.type.toLowerCase().includes("paper");
 
             return (
               <a
@@ -138,6 +139,7 @@ export function ProjectCard({
                   {isGit && <Github className="w-3.5 h-3.5" />}
                   {isApk && <Smartphone className="w-3.5 h-3.5" />}
                   {isDemo && <ExternalLink className="w-3.5 h-3.5" />}
+                  {isPaper && <FileText className="w-3.5 h-3.5" />}
                   {link.type}
                 </Button>
               </a>
