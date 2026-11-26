@@ -177,8 +177,35 @@ export const DATA = {
     ],
   },
 
-  // Unified 6 Projects Grid (NO Timelines / Dates)
+  // Unified Projects Grid
   projects: [
+    {
+      id: "pocket-ledger",
+      title: "Pocket Ledger — Order-to-Audit Manufacturing & GST ERP",
+      badge: "Full-Stack ERP & FinTech",
+      description:
+        "Auditable Order-to-Audit ERP prototype for small-scale packaged snack manufacturers engineered with 64-bit integer-paisa arithmetic, an immutable append-only stock ledger, dynamic place-of-supply GST engine (CGST+SGST, IGST, 0% LUT), two-step BOM costing with >3.0% yield variance alerts, ReportLab PDF invoices, OpenPyXL audit registers, and bilingual English/Tamil shop-floor workflows across 6 roles.",
+      technologies: [
+        "Python",
+        "FastAPI",
+        "SQLAlchemy",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+      ],
+      links: [
+        {
+          type: "Live Demo",
+          href: "https://youtu.be/Qo33yg0E5bE",
+        },
+        {
+          type: "GitHub Repo",
+          href: "https://github.com/Aditthan-07/Pocket-ledger-erp",
+        },
+      ],
+      visualSlotLabel: "Pocket Ledger ERP Walkthrough",
+      visualSlotHint: "Order-to-audit manufacturing workflow, GST engine & 64-bit paisa arithmetic",
+    },
     {
       id: "finsight-ai",
       title: "FinSight AI — Personal Solvency & ML Wealth Engine",
