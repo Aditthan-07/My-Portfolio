@@ -42,21 +42,22 @@ This portfolio highlights my work bridging the gap between cutting-edge artifici
 
 | Project | Category | Key Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| **FinSight AI** | Applied AI / Mobile | Flutter, Gemini Flash, ONNX, TFLite | Real-time balance sheet OCR, offline financial health scoring, instant budget analytics. |
-| **Aura** | Mobile Productivity | Flutter, SQLite, Local Storage | Offline-first focus companion, adaptive dark/light palettes, sub-16ms smooth animation loops. |
-| **RAG-CLI** | Semantic Search / CLI | Python, ChromaDB, Hugging Face | Local document vectorization, zero-cloud privacy, sub-second terminal question answering. |
-| **Slither King** | Game Engineering | Java, Swing, Custom Game Loop | Clean OOP 2D arcade snake game, precise collision grid, 60 FPS deterministic engine. |
-| **SpiderVerse** | Web Graphics / Physics | TypeScript, HTML5 Canvas | Real-time Verlet physics rope simulation, kinetic momentum curves, custom particle FX. |
-| **CSK Fan Hub** | Web App / Sports Analytics | React, Tailwind CSS, REST APIs | Live match tracker, historical player statistics, dynamic team schedule explorer. |
+| **Pocket Ledger** | Full-Stack ERP & FinTech | Python, FastAPI, SQLAlchemy, React, TypeScript | Auditable order-to-audit snack manufacturing ERP with 64-bit integer-paisa arithmetic, GST engine, ReportLab PDF invoices, and OpenPyXL registers. |
+| **PixelTruth** | AI Image Forensics & Research | Python, Flask, PyTorch, Hugging Face Transformers | Dual-transformer synthetic image detector (ViT + Swin) with input-gradient saliency heatmaps, peer-reviewed paper, and stateless REST API. |
+| **FinSight AI** | Applied AI / Wealth Engine | React Native, Expo, FastAPI, Scikit-Learn | Offline 5-axis personal solvency audit, Random Forest equity allocation model, NIFTY 50 benchmarks, and standalone Android APK. |
+| **RAG-CLI** | Semantic Search / CLI | Python, LangChain, ChromaDB, Sentence-Transformers | Terminal-based RAG tool ingesting PDF/TXT into local ChromaDB with offline cosine similarity retrieval. |
+| **SpiderVerse** | Web Graphics / Physics | JavaScript (ES6+), HTML5 Canvas, Web Audio API | Realistic pendulum web-slinging kinematics, momentum conservation, enemy combat waves, and Spider-Sense cues. |
+| **CSK Fan Hub** | Web App / Sports Portal | HTML5, CSS3, JavaScript (ES6+), Netlify | Responsive tribute portal featuring tournament milestones, dynamic player statistics filtering, and custom media controls. |
+| **Aura** | Mobile Productivity | React Native, Expo, AsyncStorage, expo-notifications | Local-first task and habit tracker with zero cloud reliance and automated OS-level advance alarm notifications. |
 
 ---
 
 ## 🛠️ Technical Stack & Core Competencies
 
-* **AI, Machine Learning & Research:** Python, PyTorch, Hugging Face, Scikit-Learn, LangChain, ChromaDB, OpenCV, Grad-CAM, DCT/FFT Frequency Analysis.
-* **App & Web Prototyping:** Flutter, Dart, React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML5 Canvas, REST APIs.
-* **Systems, Databases & Tools:** Git, GitHub, SQLite, PostgreSQL, Linux, Docker, Postman, Vite, Node.js.
-* **Core Engineering Disciplines:** Object-Oriented Programming (OOP), Data Structures & Algorithms, Design Patterns, Explainable AI (XAI), Responsive UI/UX Architecture.
+* **AI, Machine Learning & Data Systems:** Python, PyTorch, Hugging Face, Scikit-Learn, LangChain, ChromaDB, Explainable AI (Grad-CAM), ReportLab, OpenPyXL.
+* **Full-Stack & Mobile Engineering:** TypeScript, JavaScript (ES6+), React, React Native, FastAPI, SQLAlchemy, Tailwind CSS, HTML5 Canvas, Streamlit.
+* **Systems, DevOps & Tools:** Git, GitHub, Docker, Vercel, Netlify, VS Code, EAS Build, REST APIs.
+* **Core Engineering Disciplines:** Object-Oriented Architecture, Data Structures & Algorithms, Design Patterns, Explainable AI (XAI), Responsive UI/UX Architecture.
 
 ---
 
