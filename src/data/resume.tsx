@@ -190,6 +190,7 @@ export const DATA = {
       id: "pocket-ledger",
       title: "Pocket Ledger — Order-to-Audit Manufacturing & GST ERP",
       badge: "Full-Stack ERP & FinTech",
+      video: "/projects/pocket-ledger.mp4",
       description:
         "Auditable Order-to-Audit ERP prototype for small-scale packaged snack manufacturers engineered with 64-bit integer-paisa arithmetic, an immutable append-only stock ledger, dynamic place-of-supply GST engine (CGST+SGST, IGST, 0% LUT), two-step BOM costing with >3.0% yield variance alerts, ReportLab PDF invoices, OpenPyXL audit registers, and bilingual English/Tamil shop-floor workflows across 6 roles.",
       technologies: [
@@ -217,6 +218,7 @@ export const DATA = {
       id: "pixel-truth",
       title: "PixelTruth — AI Image Forensics & Research",
       badge: "AI Forensics & Research",
+      video: "/projects/pixel-truth.mp4",
       image: "/projects/pixeltruth-architecture.svg",
       description:
         "Deep learning web application utilizing an ensemble of Vision Transformer (ViT) and Swin Transformer models to classify real vs. AI-generated synthetic images, integrated with input-gradient saliency heatmaps and an IEEE-format research paper.",
