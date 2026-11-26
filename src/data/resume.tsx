@@ -324,6 +324,52 @@ export const DATA = {
       visualSlotHint: "Upload web gameplay animation or canvas combat action screenshot",
     },
     {
+      id: "aura",
+      title: "Aura — Local-First Habit & Task App",
+      badge: "Mobile Application",
+      video: "/projects/aura.mp4",
+      image: "/projects/aura.jpg",
+      description:
+        "Mobile habit and routine tracking application built with React Native and Expo, engineered around local-first data sovereignty with zero required accounts and automated OS-level advance alarm notifications scheduled 30 minutes before time-bound commitments.",
+      technologies: [
+        "React Native",
+        "Expo SDK",
+        "AsyncStorage",
+        "expo-notifications",
+        "TypeScript",
+      ],
+      links: [
+        {
+          type: "GitHub Repo",
+          href: "https://github.com/Aditthan-07/Aura",
+        },
+      ],
+      visualSlotLabel: "Aura Today & Schedule Mobile Screenshot",
+      visualSlotHint: "Upload mobile screen capture (Today's Agenda or Schedule alarm view)",
+    },
+    {
+      id: "slither-king",
+      title: "Slither King — Classic Arcade Game",
+      badge: "Java Desktop Arcade",
+      video: "/projects/slither-king.mp4",
+      description:
+        "Modernized desktop Snake arcade game built in Java with Swing. Implements clean Object-Oriented Architecture, modular game loop managers (movement, collision detection, tunable obstacle generation), and persistent high-score tracking across sessions.",
+      technologies: [
+        "Java",
+        "Java Swing",
+        "OOP Architecture",
+        "State Persistence",
+      ],
+      links: [
+        {
+          type: "GitHub Repo",
+          href: "https://github.com/Aditthan-07/SlitherKing.git",
+        },
+      ],
+      visualSlotLabel: "Slither King Gameplay GIF / Screenshot",
+      visualSlotHint: "Upload desktop gameplay recording or screenshot showing snake movement & obstacle generation",
+    },
+    {
       id: "csk-fan-hub",
       title: "CSK-Fan-Hub — Interactive Sports Fan Portal",
       badge: "Web Platform & Tribute",
@@ -349,30 +395,6 @@ export const DATA = {
       ],
       visualSlotLabel: "CSK Fan Hub Web Portal Screenshot",
       visualSlotHint: "Upload roster gallery or interactive milestone showcase screenshot",
-    },
-    {
-      id: "aura",
-      title: "Aura — Local-First Habit & Task App",
-      badge: "Mobile Application",
-      video: "/projects/aura.mp4",
-      image: "/projects/aura.jpg",
-      description:
-        "Mobile habit and routine tracking application built with React Native and Expo, engineered around local-first data sovereignty with zero required accounts and automated OS-level advance alarm notifications scheduled 30 minutes before time-bound commitments.",
-      technologies: [
-        "React Native",
-        "Expo SDK",
-        "AsyncStorage",
-        "expo-notifications",
-        "TypeScript",
-      ],
-      links: [
-        {
-          type: "GitHub Repo",
-          href: "https://github.com/Aditthan-07/Aura",
-        },
-      ],
-      visualSlotLabel: "Aura Today & Schedule Mobile Screenshot",
-      visualSlotHint: "Upload mobile screen capture (Today's Agenda or Schedule alarm view)",
     },
   ],
 

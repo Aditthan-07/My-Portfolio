@@ -47,8 +47,9 @@ This portfolio highlights my work bridging the gap between cutting-edge artifici
 | **FinSight AI** | Applied AI / Wealth Engine | React Native, Expo, FastAPI, Scikit-Learn | Offline 5-axis personal solvency audit, Random Forest equity allocation model, NIFTY 50 benchmarks, and standalone Android APK. |
 | **RAG-CLI** | Semantic Search / CLI | Python, LangChain, ChromaDB, Sentence-Transformers | Terminal-based RAG tool ingesting PDF/TXT into local ChromaDB with offline cosine similarity retrieval. |
 | **SpiderVerse** | Web Graphics / Physics | JavaScript (ES6+), HTML5 Canvas, Web Audio API | Realistic pendulum web-slinging kinematics, momentum conservation, enemy combat waves, and Spider-Sense cues. |
-| **CSK Fan Hub** | Web App / Sports Portal | HTML5, CSS3, JavaScript (ES6+), Netlify | Responsive tribute portal featuring tournament milestones, dynamic player statistics filtering, and custom media controls. |
 | **Aura** | Mobile Productivity | React Native, Expo, AsyncStorage, expo-notifications | Local-first task and habit tracker with zero cloud reliance and automated OS-level advance alarm notifications. |
+| **Slither King** | Game Engineering | Java, Swing, Custom Game Loop | Clean OOP 2D arcade snake game, precise collision grid, and 60 FPS deterministic engine. |
+| **CSK Fan Hub** | Web App / Sports Portal | HTML5, CSS3, JavaScript (ES6+), Netlify | Responsive tribute portal featuring tournament milestones, dynamic player statistics filtering, and custom media controls. |
 
 ---
 
