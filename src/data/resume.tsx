@@ -35,7 +35,7 @@ export const DATA = {
   // Categorized Technical Stack
   skillCategories: [
     {
-      title: "AI, Machine Learning & Research",
+      title: "AI, Machine Learning & Data Systems",
       skills: [
         "Python",
         "PyTorch",
@@ -44,16 +44,22 @@ export const DATA = {
         "LangChain",
         "ChromaDB",
         "Explainable AI (Grad-CAM)",
+        "ReportLab",
+        "OpenPyXL",
       ],
     },
     {
-      title: "App & Web Prototyping",
+      title: "Full-Stack & Mobile Engineering",
       skills: [
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "React",
         "React Native",
-        "Expo",
-        "HTML5 / CSS3",
-        "JavaScript",
         "FastAPI",
+        "SQLAlchemy",
+        "Tailwind CSS",
+        "HTML5 / CSS3",
+        "Expo",
         "Streamlit",
       ],
     },
@@ -72,6 +78,7 @@ export const DATA = {
       skills: [
         "Git",
         "GitHub",
+        "Docker",
         "VS Code",
         "Vercel",
         "Netlify",
