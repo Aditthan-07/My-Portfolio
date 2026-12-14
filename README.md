@@ -1,5 +1,6 @@
 # Aditthan J K — Personal Developer & Applied AI Research Portfolio
 
+[![CI](https://github.com/Aditthan-07/My-Portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Aditthan-07/My-Portfolio/actions/workflows/ci.yml)
 [![Next.js](https://img.shields.io/badge/Next.js-16.1.1-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.2.3-blue?style=for-the-badge&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9.3-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
