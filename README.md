@@ -1,121 +1,140 @@
-# Aditthan J K — Personal Developer & Applied AI Research Portfolio
+<div align="center">
 
-[![CI](https://github.com/Aditthan-07/My-Portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Aditthan-07/My-Portfolio/actions/workflows/ci.yml)
-[![Next.js](https://img.shields.io/badge/Next.js-16.1.1-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19.2.3-blue?style=for-the-badge&logo=react)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9.3-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
-[![Live Website](https://img.shields.io/badge/Live_Website-aditthanjk.vercel.app-success?style=for-the-badge&logo=vercel)](https://aditthanjk.vercel.app)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+# Aditthan J K — Applied AI & Product Engineering Portfolio
 
-> **"Built for AI, Wired for Business."**  
-> 🌐 **Live Website:** [https://aditthanjk.vercel.app](https://aditthanjk.vercel.app)  
-> A high-performance, responsive personal developer portfolio showcasing production-ready AI prototypes, full-stack mobile applications, and empirical deep learning research in synthetic media forensics.
+**Built for AI, Wired for Business — local-first AI tools, zero-drift FinTech systems, and deep learning forensics.**
 
----
+[![Portfolio CI](https://github.com/Aditthan-07/My-Portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Aditthan-07/My-Portfolio/actions/workflows/ci.yml)
+[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![Vercel](https://img.shields.io/badge/Live-aditthanjk.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://aditthanjk.vercel.app)
+[![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](LICENSE)
 
-## 🌟 Overview
+[Key Features](#-key-features--architecture) · [Featured Projects](#-featured-projects) · [Project Structure](#-project-structure) · [Local Setup](#-local-setup) · [Author](#-author)
 
-I am **Aditthan J K**, a Pre-Final Year Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning** at **Sri Krishna College of Technology (SKCT)**, Coimbatore, India (CGPA: 8.28 / 10). 
-
-This portfolio highlights my work bridging the gap between cutting-edge artificial intelligence models and high-performance, human-centric software products. It features an interactive, full-viewport welcome experience, sticky scroll continuity headers, dynamic theme switching, deep dive modal sheets for research publications, and interactive video demos for every major engineering project.
+</div>
 
 ---
 
-## 🔬 Featured Research
+I am **Aditthan J K**, a Pre-Final Year Computer Science & Engineering (AI & ML) undergraduate at **Sri Krishna College of Technology (SKCT)**, Coimbatore (`CGPA: 8.04 / 10.0`). My focus sits at the intersection of applied machine learning, deterministic backend engineering, and fast, human-centric product execution.
 
-### **Pixel Truth: Dual-Transformer Ensemble with Local Texture and Frequency Saliency for Synthetic Media Attribution**
-*Aditthan J K, Dr. S. Deepa (Under Peer Review, 2026)*
-
-* **Core Problem:** Mitigating the vulnerability of standard CNN-based deepfake detectors to adversarial post-processing (JPEG compression, Gaussian noise, motion blur).
-* **Novel Architecture:** Dual-branch parallel vision transformer combining:
-  1. **Spatial Stream (Swin Transformer):** Analyzes spatial RGB patches and fine edge gradients.
-  2. **Frequency Stream (Frequency-Domain ViT):** Analyzes Discrete Cosine Transform (DCT) & Fast Fourier Transform (FFT) spectrogram components to detect phase inconsistencies and generative frequency artifacts.
-  3. **Cross-Attention Fusion & Grad-CAM Saliency:** Yields interpretable attribution heatmaps highlighting manipulated facial boundaries and artifact clusters.
-* **Empirical Benchmarks:**
-  - **91.8% Attribution Accuracy** & **0.942 AUC-ROC** on FaceForensics++ and Celeb-DF v2.
-  - Robust against quality factor $Q=50$ JPEG re-compression with less than 4.1% performance degradation.
-* **Paper & Assets:** Interactive SVG architecture diagram modal, full markdown manuscript, and PDF preprints integrated directly into the portfolio.
+This repository powers my live developer portfolio at **[aditthanjk.vercel.app](https://aditthanjk.vercel.app)**. Built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS v4**, it brings together interactive engineering project demos, a full-text research showcase, technical MDX articles, and downloadable resume assets in a static-first layout.
 
 ---
 
-## 🚀 Featured Engineering Projects
+## ✨ Key Features & Architecture
 
-| Project | Category | Key Stack | Highlights |
-| :--- | :--- | :--- | :--- |
-| **Pocket Ledger** | Full-Stack ERP & FinTech | Python, FastAPI, SQLAlchemy, React, TypeScript | Auditable order-to-audit snack manufacturing ERP with 64-bit integer-paisa arithmetic, GST engine, ReportLab PDF invoices, and OpenPyXL registers. |
-| **PixelTruth** | AI Image Forensics & Research | Python, Flask, PyTorch, Hugging Face Transformers | Dual-transformer synthetic image detector (ViT + Swin) with input-gradient saliency heatmaps, peer-reviewed paper, and stateless REST API. |
-| **FinSight AI** | Applied AI / Wealth Engine | React Native, Expo, FastAPI, Scikit-Learn | Offline 5-axis personal solvency audit, Random Forest equity allocation model, NIFTY 50 benchmarks, and standalone Android APK. |
-| **RAG-CLI** | Semantic Search / CLI | Python, LangChain, ChromaDB, Sentence-Transformers | Terminal-based RAG tool ingesting PDF/TXT into local ChromaDB with offline cosine similarity retrieval. |
-| **SpiderVerse** | Web Graphics / Physics | JavaScript (ES6+), HTML5 Canvas, Web Audio API | Realistic pendulum web-slinging kinematics, momentum conservation, enemy combat waves, and Spider-Sense cues. |
-| **Aura** | Mobile Productivity | React Native, Expo, AsyncStorage, expo-notifications | Local-first task and habit tracker with zero cloud reliance and automated OS-level advance alarm notifications. |
-| **Slither King** | Game Engineering | Java, Swing, Custom Game Loop | Clean OOP 2D arcade snake game, precise collision grid, and 60 FPS deterministic engine. |
-| **CSK Fan Hub** | Web App / Sports Portal | HTML5, CSS3, JavaScript (ES6+), Netlify | Responsive tribute portal featuring tournament milestones, dynamic player statistics filtering, and custom media controls. |
+- **Next.js 16 App Router & Hybrid Rendering:** Serves pre-rendered static views (`/` and `/blog/[slug]` via `generateStaticParams`) alongside on-demand routes (`/blog`, OpenGraph image routes) with React Strict Mode enabled.
+- **Content-Collections MDX Blog Engine:** Compiles `.mdx` engineering writeups (`content/*.mdx`) via `@content-collections/mdx`, `remark-gfm`, and custom `remarkCodeMeta` code-block parsing (`src/lib/remark-code-meta.ts`) with `shiki` / `rehype-pretty-code`.
+- **MagicUI Animations & Responsive Dock UI:** Combines lightweight Framer Motion transitions (`blur-fade.tsx`), an ambient `FlickeringGrid` header background (`flickering-grid.tsx`), a floating bottom navigation `Dock` (`dock.tsx`), light/dark theme switching (`next-themes`), and an interactive research paper modal (`research-paper-modal.tsx`).
+- **Hardened Security Headers (`next.config.mjs`):** Enforces `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`, and `Permissions-Policy: camera=(), microphone=(), geolocation=()` across all `/:path*` routes.
+- **SEO, OpenGraph & Automated CI:** Configures canonical metadata, `summary_large_image` Twitter/OpenGraph cards (`opengraph-image.tsx`), search-crawler directives (`src/app/layout.tsx`), and a GitHub Actions workflow (`.github/workflows/ci.yml`) running `npm run build`, `npx tsc --noEmit`, and `npm run lint` on every push and PR to `main`.
 
 ---
 
-## 🛠️ Technical Stack & Core Competencies
+## 🚀 Featured Projects
 
-* **AI, Machine Learning & Data Systems:** Python, PyTorch, Hugging Face, Scikit-Learn, LangChain, ChromaDB, Explainable AI (Grad-CAM), ReportLab, OpenPyXL.
-* **Full-Stack & Mobile Engineering:** TypeScript, JavaScript (ES6+), React, React Native, FastAPI, SQLAlchemy, Tailwind CSS, HTML5 Canvas, Streamlit.
-* **Systems, DevOps & Tools:** Git, GitHub, Docker, Vercel, Netlify, VS Code, EAS Build, REST APIs.
-* **Core Engineering Disciplines:** Object-Oriented Architecture, Data Structures & Algorithms, Design Patterns, Explainable AI (XAI), Responsive UI/UX Architecture.
-
----
-
-## 🎨 Design System & UX Highlights
-
-* **Full-Viewport Scroll-Driven Reveal:** Minimalist full-height introductory welcome hero screen with smooth scroll cues and parallax dismissal.
-* **Persistent Scroll Continuity:** Sticky top header with smooth scroll-to-top functionality and internship readiness badge.
-* **Floating Bottom Dock:** Modern macOS-inspired dock with quick section navigation, social links, resume download, and instant theme toggling.
-* **Optimized Typography & Editorial Alignment:** Plus Jakarta Sans & Inter paired with justified editorial body copy for maximum readability.
-* **Lightweight & High Performance:** 100% static generation for content pages, zero extraneous bundle weight, sub-second page transitions.
+| # | Project | Stack | Repository |
+| :---: | :--- | :--- | :--- |
+| 1 | **MailBrief** — Local-first multi-account AI email client (`v1.0.0`, isolated Llama-3.2-3B worker, Windows Hello lock, pooled IMAP/SMTP) | Python 3.13, FastAPI, LangGraph, llama.cpp, Windows Hello, IMAP/SMTP | [Aditthan-07/MailBrief](https://github.com/Aditthan-07/MailBrief) |
+| 2 | **PixelTruth** — Dual-transformer (ViT + Swin) synthetic image forensics & saliency heatmap research | Python, Flask, PyTorch, Hugging Face Transformers | [Aditthan-07/Pixel-Truth](https://github.com/Aditthan-07/Pixel-Truth) |
+| 3 | **PocketLedger** — Order-to-audit manufacturing & GST ERP with 64-bit integer-paisa arithmetic | Python, FastAPI, SQLAlchemy, React, TypeScript, Tailwind CSS | [Aditthan-07/Pocket-ledger-erp](https://github.com/Aditthan-07/Pocket-ledger-erp) |
+| 4 | **EquiLedger-Expense-Engine** — Zero-drift minor-unit group splitting, greedy cash-flow compression & UPI QR | Python, FastAPI, SQLite, React, TypeScript, Tailwind CSS | [Aditthan-07/EquiLedger-Expense-Engine](https://github.com/Aditthan-07/EquiLedger-Expense-Engine) |
+| 5 | **FinSight AI** — Offline 5-axis solvency audit, Scikit-Learn Random Forest equity engine & Android APK | React Native, Expo SDK 51, FastAPI, Scikit-Learn, TypeScript | [Aditthan-07/Investor_App](https://github.com/Aditthan-07/Investor_App) |
+| 6 | **RAG-CLI** — Offline semantic document ingestion & cosine similarity retrieval over ChromaDB | Python, LangChain, ChromaDB, Sentence-Transformers | [Aditthan-07/Rag-CLI](https://github.com/Aditthan-07/Rag-CLI) |
+| 7 | **Aura** — Local-first habit & schedule tracker with advance OS alarm notifications | React Native, Expo SDK, AsyncStorage, TypeScript | [Aditthan-07/Aura](https://github.com/Aditthan-07/Aura) |
+| 8 | **SpiderVerse** — 2D pendulum web-swinging physics engine with combat waves & Web Audio cues | HTML5 Canvas, JavaScript (ES6+), Web Audio API, Netlify | [Aditthan-07/Spiderverse](https://github.com/Aditthan-07/Spiderverse) |
+| 9 | **Slither King** — Object-oriented desktop arcade engine with modular loop & obstacle generation | Java, Java Swing, OOP Architecture | [Aditthan-07/SlitherKing](https://github.com/Aditthan-07/SlitherKing) |
+| 10 | **CSK-Fan-Hub** — Interactive cricket tribute portal with roster filters, milestones & media controls | HTML5, CSS3, JavaScript (ES6+), Netlify | [Aditthan-07/CSK-Fan-Hub](https://github.com/Aditthan-07/CSK-Fan-Hub) |
 
 ---
 
-## 💻 Getting Started Locally
+## 📁 Project Structure
 
-### Prerequisites
-* **Node.js**: `v18.0.0` or higher
-* **npm**: `v9.0.0` or higher
-
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/Aditthan-07/My-Portfolio.git
-   cd My-Portfolio
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Run the local development server:**
-   ```bash
-   npm run dev
-   ```
-   Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-4. **Build for production:**
-   ```bash
-   npm run build
-   npm run start
-   ```
+```text
+My-Portfolio/
+├── .github/
+│   └── workflows/
+│       └── ci.yml                       # Next.js build, tsc, and ESLint CI
+├── content/                             # Technical MDX blog posts
+│   ├── offline-rag-with-chromadb.mdx
+│   ├── offline-solvency-radar.mdx
+│   └── pixel-truth-dual-transformer.mdx
+├── public/
+│   ├── docs/                            # Archived paper & resume copies
+│   ├── fonts/                           # Local ClashDisplay & CabinetGrotesk fonts
+│   ├── images/                          # Profile avatar assets
+│   ├── projects/                        # Project demo videos & architecture diagrams
+│   ├── pixel-truth-paper.md             # Full research paper markdown
+│   └── resume.pdf                       # Latest downloadable resume PDF
+├── src/
+│   ├── app/
+│   │   ├── blog/                        # Blog index, dynamic [slug], and OG routes
+│   │   ├── globals.css
+│   │   ├── layout.tsx                   # Metadata, SEO, theme & FlickeringGrid layout
+│   │   ├── not-found.tsx
+│   │   ├── opengraph-image.tsx
+│   │   └── page.tsx                     # Home portfolio view
+│   ├── components/
+│   │   ├── magicui/                     # BlurFade, Dock, FlickeringGrid
+│   │   ├── mdx/                         # CodeBlock & MediaContainer
+│   │   ├── section/                     # Projects, Research, Skills & Contact sections
+│   │   ├── ui/                          # Radix/shadcn-style primitives
+│   │   ├── navbar.tsx
+│   │   ├── project-card.tsx
+│   │   ├── research-paper-modal.tsx
+│   │   ├── top-header.tsx
+│   │   └── welcome-screen.tsx
+│   ├── data/
+│   │   └── resume.tsx                   # Centralized portfolio, skills & 10-project data
+│   ├── lib/
+│   │   ├── pagination.ts
+│   │   ├── remark-code-meta.ts
+│   │   └── utils.ts
+│   └── mdx-components.tsx
+├── content-collections.ts               # MDX schema & remark/rehype compilation
+├── next.config.mjs                      # Content Collections wrapper & security headers
+├── package.json
+└── tsconfig.json
+```
 
 ---
 
-## 📬 Contact & Connect
+## 🛠️ Local Setup
 
-* **Author:** Aditthan J K
-* **Email:** [aditthanjeganathan067@gmail.com](mailto:aditthanjeganathan067@gmail.com)
-* **LinkedIn:** [linkedin.com/in/aditthan-j-k](https://www.linkedin.com/in/aditthan-j-k)
-* **GitHub:** [github.com/Aditthan-07](https://github.com/Aditthan-07)
-* **Location:** Madurai / Coimbatore, Tamil Nadu, India
+**Prerequisites:** Node.js `18+` (CI runs Node `22`) and `npm`.
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/Aditthan-07/My-Portfolio.git
+cd My-Portfolio
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the local development server (http://localhost:3000)
+npm run dev
+
+# 4. Run production build, typecheck, and lint
+npm run build
+npx tsc --noEmit
+npm run lint
+```
 
 ---
 
-## 📄 License
+## 👤 Author
 
-This project is licensed under the [MIT License](LICENSE.md) — feel free to use it for personal inspiration.
+**Aditthan J K** — Pre-Final Year B.E. CSE (AI & ML), SKCT Coimbatore
+
+- **Portfolio:** [aditthanjk.vercel.app](https://aditthanjk.vercel.app)
+- **GitHub:** [github.com/Aditthan-07](https://github.com/Aditthan-07)
+- **LinkedIn:** [linkedin.com/in/aditthan-jk](https://www.linkedin.com/in/aditthan-jk)
+
+---
+
+<div align="center">
+  <sub>Licensed under the <a href="LICENSE">MIT License</a>.</sub>
+</div>
