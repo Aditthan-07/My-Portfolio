@@ -155,7 +155,7 @@ export default function Page() {
             <BlurFade delay={BLUR_FADE_DELAY * 3} duration={0.55} yOffset={24} inView={true}>
               <div className="p-6 sm:p-8 rounded-2xl border border-border/80 bg-card hover:border-primary/40 shadow-xs transition-all text-sm sm:text-base text-muted-foreground space-y-4 leading-relaxed">
                 <p className="editorial-justify">
-                  I am a <strong className="text-foreground">Pre-Final Year undergraduate</strong> in Computer Science &amp; Engineering (AI &amp; ML) at Sri Krishna College of Technology (SKCT), Coimbatore, maintaining a cumulative GPA of <strong className="text-foreground">8.03 / 10.0</strong>.
+                  I am a <strong className="text-foreground">Pre-Final Year undergraduate</strong> in Computer Science &amp; Engineering (AI &amp; ML) at Sri Krishna College of Technology (SKCT), Coimbatore, maintaining a cumulative GPA of <strong className="text-foreground">8.04 / 10.0</strong>.
                 </p>
                 <p className="editorial-justify">
                   My work spans <strong className="text-foreground">Applied AI, rapid product prototyping, mobile applications, and interactive web builds</strong>, paired with strong product and business intuition. Rather than confining myself to abstract research or isolated code, I focus on building functional systems from scratch—integrating transformer models, local vector databases, and responsive mobile interfaces into live, usable tools that deliver genuine user impact.
@@ -173,7 +173,7 @@ export default function Page() {
           <ResearchSection />
         </BlurFade>
 
-        {/* 4. Projects (Unified 2-Column Desktop Grid for 6 Projects) */}
+        {/* 4. Projects (Unified 2-Column Desktop Grid for 10 Projects) */}
         <BlurFade delay={BLUR_FADE_DELAY * 2} duration={0.55} yOffset={24} inView={true}>
           <ProjectsSection />
         </BlurFade>
