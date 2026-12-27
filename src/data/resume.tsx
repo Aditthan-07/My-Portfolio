@@ -184,36 +184,38 @@ export const DATA = {
     ],
   },
 
-  // Unified Projects Grid
+  // Unified Projects Grid (Exact Order 1–10)
   projects: [
+    // 1. MailBrief
     {
-      id: "pocket-ledger",
-      title: "Pocket Ledger — Order-to-Audit Manufacturing & GST ERP",
-      badge: "Full-Stack ERP & FinTech",
-      video: "/projects/pocket-ledger.mp4",
+      id: "mailbrief",
+      title: "MailBrief — Local-First Multi-Account AI Email Client",
+      badge: "Applied AI & Systems (v1.0.0)",
+      video: "/projects/mailbrief.mp4",
       description:
-        "Auditable Order-to-Audit ERP prototype for small-scale packaged snack manufacturers engineered with 64-bit integer-paisa arithmetic, an immutable append-only stock ledger, dynamic place-of-supply GST engine (CGST+SGST, IGST, 0% LUT), two-step BOM costing with >3.0% yield variance alerts, ReportLab PDF invoices, OpenPyXL audit registers, and bilingual English/Tamil shop-floor workflows across 6 roles.",
+        "Local-first desktop AI email client uniting Personal Gmail and College Google Workspace accounts in a Gmail-style 2-view UI. Features fail-closed Windows Hello / CredUI device locking, OS Keyring storage, RLock-serialized pooled IMAP/SMTP, instant 60s tabCache with optimistic read/unread sync, an isolated Llama-3.2-3B-Instruct subprocess worker with KV-cache reset and heuristic fallback, and recipient-bound SMTP replies.",
       technologies: [
-        "Python",
+        "Python 3.13",
         "FastAPI",
-        "SQLAlchemy",
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
+        "LangGraph",
+        "llama.cpp",
+        "Windows Hello",
+        "IMAP / SMTP",
       ],
       links: [
         {
-          type: "Live Demo",
-          href: "https://youtu.be/Qo33yg0E5bE",
+          type: "GitHub Repo",
+          href: "https://github.com/Aditthan-07/MailBrief",
         },
         {
-          type: "GitHub Repo",
-          href: "https://github.com/Aditthan-07/Pocket-ledger-erp",
+          type: "v1.0.0 Release",
+          href: "https://github.com/Aditthan-07/MailBrief/releases/tag/v1.0.0",
         },
       ],
-      visualSlotLabel: "Pocket Ledger ERP Walkthrough",
-      visualSlotHint: "Order-to-audit manufacturing workflow, GST engine & 64-bit paisa arithmetic",
+      visualSlotLabel: "MailBrief Product Demo",
+      visualSlotHint: "Multi-account inbox, Windows Hello lock & local Llama-3.2-3B AI reply workflow",
     },
+    // 2. PixelTruth
     {
       id: "pixel-truth",
       title: "PixelTruth — AI Image Forensics & Research",
@@ -243,6 +245,61 @@ export const DATA = {
       visualSlotLabel: "PixelTruth Architecture & Saliency Heatmaps",
       visualSlotHint: "Dual-transformer ensemble with input-gradient explainability",
     },
+    // 3. PocketLedger
+    {
+      id: "pocket-ledger",
+      title: "Pocket Ledger — Order-to-Audit Manufacturing & GST ERP",
+      badge: "Full-Stack ERP & FinTech",
+      video: "/projects/pocket-ledger.mp4",
+      description:
+        "Auditable Order-to-Audit ERP prototype for small-scale packaged snack manufacturers engineered with 64-bit integer-paisa arithmetic, an immutable append-only stock ledger, dynamic place-of-supply GST engine (CGST+SGST, IGST, 0% LUT), two-step BOM costing with >3.0% yield variance alerts, ReportLab PDF invoices, OpenPyXL audit registers, and bilingual English/Tamil shop-floor workflows across 6 roles.",
+      technologies: [
+        "Python",
+        "FastAPI",
+        "SQLAlchemy",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+      ],
+      links: [
+        {
+          type: "Live Demo",
+          href: "https://youtu.be/Qo33yg0E5bE",
+        },
+        {
+          type: "GitHub Repo",
+          href: "https://github.com/Aditthan-07/Pocket-ledger-erp",
+        },
+      ],
+      visualSlotLabel: "Pocket Ledger ERP Walkthrough",
+      visualSlotHint: "Order-to-audit manufacturing workflow, GST engine & 64-bit paisa arithmetic",
+    },
+    // 4. EquiLedger-Expense-Engine
+    {
+      id: "equiledger",
+      title: "EquiLedger — Zero-Drift Expense & Settlement Engine",
+      badge: "Full-Stack FinTech & Algorithms",
+      video: "/projects/equiledger.mp4",
+      description:
+        "Integer-minor-unit group expense splitting and minimum-cash-flow settlement engine built with FastAPI, SQLite WAL, React, and TypeScript. Features exact Hamilton largest-remainder rounding across 5 currencies, greedy transfer compression, NPCI UPI deep links with offline SVG QR modals, CSV/JSON backup restore, and 17 typed REST endpoints.",
+      technologies: [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+      ],
+      links: [
+        {
+          type: "GitHub Repo",
+          href: "https://github.com/Aditthan-07/EquiLedger-Expense-Engine",
+        },
+      ],
+      visualSlotLabel: "EquiLedger Product Demo",
+      visualSlotHint: "Hamilton largest-remainder splitting, greedy transfer compression & UPI QR settlement",
+    },
+    // 5. FinSight AI
     {
       id: "finsight-ai",
       title: "FinSight AI — Personal Solvency & ML Wealth Engine",
@@ -273,6 +330,7 @@ export const DATA = {
       visualSlotLabel: "FinSight AI Mobile App Screenshot / Demo GIF",
       visualSlotHint: "Upload 1-2 mobile screenshots (e.g. 5-axis solvency radar, equity allocation basket)",
     },
+    // 6. RAG-CLI
     {
       id: "rag-cli",
       title: "RAG-CLI — Offline Semantic Document Retrieval",
@@ -296,6 +354,32 @@ export const DATA = {
       visualSlotLabel: "RAG-CLI Terminal Query Walkthrough",
       visualSlotHint: "Upload terminal GIF or CLI screen capture showing ingestion and querying",
     },
+    // 7. Aura
+    {
+      id: "aura",
+      title: "Aura — Local-First Habit & Task App",
+      badge: "Mobile Application",
+      video: "/projects/aura.mp4",
+      image: "/projects/aura.jpg",
+      description:
+        "Mobile habit and routine tracking application built with React Native and Expo, engineered around local-first data sovereignty with zero required accounts and automated OS-level advance alarm notifications scheduled 30 minutes before time-bound commitments.",
+      technologies: [
+        "React Native",
+        "Expo SDK",
+        "AsyncStorage",
+        "expo-notifications",
+        "TypeScript",
+      ],
+      links: [
+        {
+          type: "GitHub Repo",
+          href: "https://github.com/Aditthan-07/Aura",
+        },
+      ],
+      visualSlotLabel: "Aura Today & Schedule Mobile Screenshot",
+      visualSlotHint: "Upload mobile screen capture (Today's Agenda or Schedule alarm view)",
+    },
+    // 8. SpiderVerse
     {
       id: "spiderverse",
       title: "SpiderVerse — 2D Physics Web-Swinging Game",
@@ -323,30 +407,7 @@ export const DATA = {
       visualSlotLabel: "SpiderVerse Gameplay GIF / Screenshot",
       visualSlotHint: "Upload web gameplay animation or canvas combat action screenshot",
     },
-    {
-      id: "aura",
-      title: "Aura — Local-First Habit & Task App",
-      badge: "Mobile Application",
-      video: "/projects/aura.mp4",
-      image: "/projects/aura.jpg",
-      description:
-        "Mobile habit and routine tracking application built with React Native and Expo, engineered around local-first data sovereignty with zero required accounts and automated OS-level advance alarm notifications scheduled 30 minutes before time-bound commitments.",
-      technologies: [
-        "React Native",
-        "Expo SDK",
-        "AsyncStorage",
-        "expo-notifications",
-        "TypeScript",
-      ],
-      links: [
-        {
-          type: "GitHub Repo",
-          href: "https://github.com/Aditthan-07/Aura",
-        },
-      ],
-      visualSlotLabel: "Aura Today & Schedule Mobile Screenshot",
-      visualSlotHint: "Upload mobile screen capture (Today's Agenda or Schedule alarm view)",
-    },
+    // 9. Slither King
     {
       id: "slither-king",
       title: "Slither King — Classic Arcade Game",
@@ -369,6 +430,7 @@ export const DATA = {
       visualSlotLabel: "Slither King Gameplay GIF / Screenshot",
       visualSlotHint: "Upload desktop gameplay recording or screenshot showing snake movement & obstacle generation",
     },
+    // 10. CSK-Fan-Hub
     {
       id: "csk-fan-hub",
       title: "CSK-Fan-Hub — Interactive Sports Fan Portal",
@@ -407,7 +469,7 @@ export const DATA = {
       location: "Coimbatore, Tamil Nadu, India",
       start: "Aug 2024",
       end: "Mar 2028 (Expected)",
-      grade: "Cumulative GPA: 8.03 / 10.0 (4th Semester)",
+      grade: "Cumulative GPA: 8.04 / 10.0 (4th Semester)",
       coreCoursework: [
         "Data Structures & Algorithms",
         "Machine Learning",
