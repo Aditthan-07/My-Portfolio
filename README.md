@@ -1,36 +1,34 @@
 <div align="center">
 
-# Aditthan J K — Applied AI & Product Engineering Portfolio
+# Aditthan J K — Developer Portfolio
 
-**Built for AI, Wired for Business — local-first AI tools, zero-drift FinTech systems, and deep learning forensics.**
+**Built for AI, Wired for Business — applied ML systems, full-stack web & mobile builds, and forensic research.**
 
 [![Portfolio CI](https://github.com/Aditthan-07/My-Portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Aditthan-07/My-Portfolio/actions/workflows/ci.yml)
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Vercel](https://img.shields.io/badge/Live-aditthanjk.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://aditthanjk.vercel.app)
+[![Vercel](https://img.shields.io/badge/Vercel-Live_Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://aditthanjk.vercel.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](LICENSE)
 
-[Key Features](#-key-features--architecture) · [Project Structure](#-project-structure) · [Local Setup](#-local-setup) · [Author](#-author)
+[Architecture](#-key-features--architecture) · [Project Structure](#-project-structure) · [Local Setup](#-local-setup) · [Author](#-author)
 
 </div>
 
 ---
 
-I am **Aditthan J K**, a Pre-Final Year Computer Science & Engineering (AI & ML) undergraduate at **Sri Krishna College of Technology (SKCT)**, Coimbatore (`CGPA: 8.04 / 10.0`). My focus sits at the intersection of applied machine learning, deterministic backend engineering, and fast, human-centric product execution.
-
-This repository powers my live developer portfolio at **[aditthanjk.vercel.app](https://aditthanjk.vercel.app)**. Built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS v4**, it showcases interactive project demos, a full-text research paper viewer, technical MDX articles, and downloadable resume assets—explore the complete project lineup directly on the live site.
+Source repository for **[aditthanjk.vercel.app](https://aditthanjk.vercel.app)** — the personal portfolio of **Aditthan J K**, a Pre-Final Year B.E. CSE (AI & ML) student at **Sri Krishna College of Technology (SKCT)** (`CGPA: 8.04 / 10.0`). Built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS v4**, featuring video-backed project demos, an interactive research paper viewer, MDX engineering writeups, and downloadable resume assets.
 
 ---
 
 ## ✨ Key Features & Architecture
 
-- **Next.js 16 App Router & Hybrid Rendering:** Serves pre-rendered static views (`/` and `/blog/[slug]` via `generateStaticParams`) alongside on-demand routes (`/blog`, OpenGraph image routes) with React Strict Mode enabled.
-- **Content-Collections MDX Blog Engine:** Compiles `.mdx` engineering writeups (`content/*.mdx`) via `@content-collections/mdx`, `remark-gfm`, and custom `remarkCodeMeta` code-block parsing (`src/lib/remark-code-meta.ts`) with `shiki` / `rehype-pretty-code`.
-- **MagicUI Animations & Responsive Dock UI:** Combines lightweight Framer Motion transitions (`blur-fade.tsx`), an ambient `FlickeringGrid` header background (`flickering-grid.tsx`), a floating bottom navigation `Dock` (`dock.tsx`), light/dark theme switching (`next-themes`), and an interactive research paper modal (`research-paper-modal.tsx`).
-- **Hardened Security Headers (`next.config.mjs`):** Enforces `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`, and `Permissions-Policy: camera=(), microphone=(), geolocation=()` across all `/:path*` routes.
-- **SEO, OpenGraph & Automated CI:** Configures canonical metadata, `summary_large_image` Twitter/OpenGraph cards (`opengraph-image.tsx`), search-crawler directives (`src/app/layout.tsx`), and a GitHub Actions workflow (`.github/workflows/ci.yml`) running `npm run build`, `npx tsc --noEmit`, and `npm run lint` on every push and PR to `main`.
+- **Next.js 16 App Router:** Hybrid static and dynamic routing across `/` and `/blog/[slug]` (`generateStaticParams`), wrapped in React Strict Mode.
+- **MDX Blog Engine:** Compiles `content/*.mdx` via `@content-collections/mdx`, `remark-gfm`, and custom code-block metadata (`src/lib/remark-code-meta.ts`) with `shiki` / `rehype-pretty-code`.
+- **MagicUI & Theme System:** Smooth `BlurFade` transitions, `FlickeringGrid` header backdrop, floating bottom `Dock` navigation, `next-themes` dark/light toggle, and an interactive research modal.
+- **Security Headers (`next.config.mjs`):** Applies `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`, and strict `Permissions-Policy` across all routes.
+- **SEO, OpenGraph & CI:** Canonical metadata (`src/app/layout.tsx`), dynamic OG image generation (`opengraph-image.tsx`), and automated GitHub Actions CI (`.github/workflows/ci.yml`) running build, `tsc`, and ESLint checks.
 
 ---
 
@@ -38,49 +36,28 @@ This repository powers my live developer portfolio at **[aditthanjk.vercel.app](
 
 ```text
 My-Portfolio/
-├── .github/
-│   └── workflows/
-│       └── ci.yml                       # Next.js build, tsc, and ESLint CI
-├── content/                             # Technical MDX blog posts
-│   ├── offline-rag-with-chromadb.mdx
-│   ├── offline-solvency-radar.mdx
-│   └── pixel-truth-dual-transformer.mdx
+├── .github/workflows/ci.yml      # Next.js build, tsc, and ESLint workflow
+├── content/                      # MDX technical blog articles
 ├── public/
-│   ├── docs/                            # Archived paper & resume copies
-│   ├── fonts/                           # Local ClashDisplay & CabinetGrotesk fonts
-│   ├── images/                          # Profile avatar assets
-│   ├── projects/                        # Project demo videos & architecture diagrams
-│   ├── pixel-truth-paper.md             # Full research paper markdown
-│   └── resume.pdf                       # Latest downloadable resume PDF
+│   ├── docs/                     # Archived resume & research paper copies
+│   ├── fonts/                    # Local ClashDisplay & CabinetGrotesk fonts
+│   ├── images/                   # Profile avatar assets
+│   ├── projects/                 # Project demo videos & architecture SVGs
+│   ├── pixel-truth-paper.md      # Full research paper manuscript
+│   └── resume.pdf                # Latest resume PDF
 ├── src/
-│   ├── app/
-│   │   ├── blog/                        # Blog index, dynamic [slug], and OG routes
-│   │   ├── globals.css
-│   │   ├── layout.tsx                   # Metadata, SEO, theme & FlickeringGrid layout
-│   │   ├── not-found.tsx
-│   │   ├── opengraph-image.tsx
-│   │   └── page.tsx                     # Home portfolio view
+│   ├── app/                      # App Router pages, layouts, globals & OG routes
 │   ├── components/
-│   │   ├── magicui/                     # BlurFade, Dock, FlickeringGrid
-│   │   ├── mdx/                         # CodeBlock & MediaContainer
-│   │   ├── section/                     # Projects, Research, Skills & Contact sections
-│   │   ├── ui/                          # Radix/shadcn-style primitives
-│   │   ├── navbar.tsx
-│   │   ├── project-card.tsx
-│   │   ├── research-paper-modal.tsx
-│   │   ├── top-header.tsx
-│   │   └── welcome-screen.tsx
-│   ├── data/
-│   │   └── resume.tsx                   # Centralized portfolio, skills & 10-project data
-│   ├── lib/
-│   │   ├── pagination.ts
-│   │   ├── remark-code-meta.ts
-│   │   └── utils.ts
-│   └── mdx-components.tsx
-├── content-collections.ts               # MDX schema & remark/rehype compilation
-├── next.config.mjs                      # Content Collections wrapper & security headers
-├── package.json
-└── tsconfig.json
+│   │   ├── magicui/              # BlurFade, Dock, FlickeringGrid
+│   │   ├── mdx/                  # CodeBlock & MediaContainer
+│   │   ├── section/              # Projects, Research, Skills & Contact sections
+│   │   └── ui/                   # Radix/shadcn-style UI primitives
+│   ├── data/resume.tsx           # Centralized portfolio, skills & project data
+│   ├── lib/                      # Pagination, remark code meta & class helpers
+│   └── mdx-components.tsx        # Custom MDX component mappings
+├── content-collections.ts        # Content Collections MDX schema & plugins
+├── next.config.mjs               # Content Collections wrapper & HTTP headers
+└── package.json
 ```
 
 ---
