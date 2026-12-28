@@ -64,23 +64,19 @@ My-Portfolio/
 
 ## 🛠️ Local Setup
 
-**Prerequisites:** Node.js `18+` (CI runs Node `22`) and `npm`.
+Requires **Node.js 18+** (CI targets Node `22`) and `npm`:
 
 ```bash
-# 1. Clone the repository
 git clone https://github.com/Aditthan-07/My-Portfolio.git
 cd My-Portfolio
-
-# 2. Install dependencies
 npm install
+npm run dev          # Start local dev server at http://localhost:3000
+```
 
-# 3. Start the local development server (http://localhost:3000)
-npm run dev
+Verify the production build, types, and lint locally before pushing:
 
-# 4. Run production build, typecheck, and lint
-npm run build
-npx tsc --noEmit
-npm run lint
+```bash
+npm run build && npx tsc --noEmit && npm run lint
 ```
 
 ---
@@ -89,7 +85,7 @@ npm run lint
 
 **Aditthan J K** — Pre-Final Year B.E. CSE (AI & ML), SKCT Coimbatore
 
-- **Portfolio:** [aditthanjk.vercel.app](https://aditthanjk.vercel.app)
+- **Live Portfolio:** [https://aditthanjk.vercel.app](https://aditthanjk.vercel.app)
 - **GitHub:** [github.com/Aditthan-07](https://github.com/Aditthan-07)
 - **LinkedIn:** [linkedin.com/in/aditthan-jk](https://www.linkedin.com/in/aditthan-jk)
 
